@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/PuerkitoBio/goquery v1.14.0
-	github.com/a-h/templ v0.3.1020
+	github.com/a-h/templ v0.3.1118
 )
 
 require (
